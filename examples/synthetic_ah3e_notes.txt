@@ -1,0 +1,5 @@
+Create a web form for DJ and sound and lighting booking inquiries.
+The business requires a client-owned calendar account before calendar integration starts.
+Which calendar provider should receive booking inquiries?
+An online payment checkout is out of scope for the first phase.
+Create an internal summary that separates booking intake from setup tasks.
